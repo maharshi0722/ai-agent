@@ -1,0 +1,13 @@
+{
+  "wallet": "0xd65a6608b2666995ee1ecf3a8d3b25c68e3800cd",
+  "expenses": [
+    {"amount": 100, "date": "2026-01-15", "paid": true},
+    {"amount": 150, "date": "2026-02-10", "paid": true},
+    {"amount": 200, "date": "2026-03-05", "paid": false}
+  ],
+  "settlements": [
+    {"amount": 100, "date": "2026-01-20", "from": "0xabc...", "to": "0xdef...", "settledOnTime": true},
+    {"amount": 150, "date": "2026-02-15", "from": "0xabc...", "to": "0xdef...", "settledOnTime": true},
+    {"amount": 80, "date": "2026-03-20", "from": "0xabc...", "to": "0xdef...", "settledOnTime": false}
+  ]
+}

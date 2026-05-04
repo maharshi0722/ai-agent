@@ -1,0 +1,17 @@
+{
+  "name": "ai-expense-trust-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "node scripts/deploy.js",
+    "run-agent": "node src/agentRun.js"
+  },
+  "devDependencies": {
+    "hardhat": "^2.16.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "ethers": "^6.0.0"
+  }
+}
